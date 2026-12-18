@@ -2,6 +2,8 @@
 
 A cozy pixel cafe on a rainy street, where tiny animals order drinks and you make them.
 
+**[▶ Play it now](https://hasanmb25.github.io/pet-pixel-cafe/)** with a mouse or touch. Your progress saves in your browser.
+
 ## How to play
 
 - Read the speech bubble, then click a cup, a base, and any milk or toppings it shows.
@@ -12,11 +14,9 @@ A cozy pixel cafe on a rainy street, where tiny animals order drinks and you mak
 
 Open `index.html` in a browser. There is nothing to install or build.
 
-## Deploy on GitHub Pages
+## Host your own copy on GitHub Pages
 
-1. Push these files to a GitHub repository.
-2. Go to **Settings > Pages > Deploy from branch > main > / (root)** and save.
-3. The game appears at `https://<username>.github.io/<repo>/`
+Push these files to a GitHub repository, then choose **Settings > Pages > Deploy from branch > main > / (root)**. The game appears at `https://<username>.github.io/<repo>/`.
 
 ## Credits
 
